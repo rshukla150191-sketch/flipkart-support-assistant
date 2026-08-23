@@ -1,0 +1,30 @@
+[
+  {
+    "query": "How many days do I have to return a t-shirt I ordered?",
+    "relevant_doc_ids": ["doc_return_apparel"]
+  },
+  {
+    "query": "When will I get my refund if I paid cash on delivery?",
+    "relevant_doc_ids": ["doc_cod_refund"]
+  },
+  {
+    "query": "Can I return my laptop after 10 days?",
+    "relevant_doc_ids": ["doc_return_electronics", "doc_warranty_electronics"]
+  },
+  {
+    "query": "Nobody came to pick up my return item, what happens now?",
+    "relevant_doc_ids": ["doc_reverse_pickup_failed", "doc_reverse_pickup_eligibility"]
+  },
+  {
+    "query": "How fast is express delivery to my city?",
+    "relevant_doc_ids": ["doc_delivery_sla_express"]
+  },
+  {
+    "query": "I received a broken product, what are my options?",
+    "relevant_doc_ids": ["doc_damaged_item"]
+  },
+  {
+    "query": "Can I exchange my shoes for a bigger size?",
+    "relevant_doc_ids": ["doc_exchange_policy"]
+  }
+]
