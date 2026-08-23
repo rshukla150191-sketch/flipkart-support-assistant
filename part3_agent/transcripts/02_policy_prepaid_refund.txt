@@ -1,0 +1,5 @@
+--- Policy Q2 ---
+USER: When will my prepaid card refund come through?
+[intent classified: policy]
+[retrieved top chunk: 'For prepaid orders paid by card, UPI, or wallet, refunds are credited back to the original payment method.' score=0.288]
+AGENT: {"answer": "For prepaid orders paid by card, UPI, or wallet, refunds are credited back to the original payment method.", "source": "policy_kb", "confidence": 0.3}

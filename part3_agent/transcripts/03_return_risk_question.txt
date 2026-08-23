@@ -1,0 +1,5 @@
+--- Return-risk Q (few-shot intent example type: 'return_risk') ---
+USER: Is order category:Apparel COD likely to be a return risk?
+[intent classified: return_risk]
+[tool_result: {"return_probability": 0.609, "risk_bucket": "Medium", "t_star_rf": 0.46, "cut_points": "Low < 0.46 <= Medium < 0.61 <= High"}]
+AGENT: {"answer": "This order has an estimated return probability of 0.61, which falls in the 'Medium' risk bucket (t*_rf=0.46).", "source": "return_risk_tool", "confidence": 0.61}
