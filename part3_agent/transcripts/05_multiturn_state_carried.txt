@@ -1,0 +1,11 @@
+--- Multi-turn Turn 1 ---
+USER: Is order category:Electronics prepaid_card likely to be returned?
+[intent classified: return_risk]
+[state after turn 1 -> order_features: {'price_inr': 1500, 'discount_pct': 20, 'customer_tenure_days': 200, 'num_previous_orders': 3, 'num_previous_returns': 0, 'delivery_distance_km': 250, 'delivery_days': 4, 'is_weekend_order': 0, 'rating_given': None, 'product_category': 'Electronics', 'payment_method': 'prepaid_card'}]
+AGENT: {"answer": "This order has an estimated return probability of 0.43, which falls in the 'Low' risk bucket (t*_rf=0.46).", "source": "return_risk_tool", "confidence": 0.57}
+
+--- Multi-turn Turn 2 (follow-up, no order details repeated) ---
+USER: What about the delivery time for that same order?
+[intent classified: policy]
+[state carried into turn 2 -> order_features still remembered: {'price_inr': 1500, 'discount_pct': 20, 'customer_tenure_days': 200, 'num_previous_orders': 3, 'num_previous_returns': 0, 'delivery_distance_km': 250, 'delivery_days': 4, 'is_weekend_order': 0, 'rating_given': None, 'product_category': 'Electronics', 'payment_method': 'prepaid_card'}]
+AGENT: {"answer": "Orders can be cancelled for free any time before they are shipped.", "source": "policy_kb", "confidence": 0.3}

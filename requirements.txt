@@ -1,0 +1,15 @@
+# Part 1
+numpy
+pandas
+scikit-learn
+joblib
+
+# Part 2
+torch
+torchvision
+pillow
+
+# Part 3
+sentence-transformers
+faiss-cpu
+langgraph

@@ -1,0 +1,5 @@
+--- Product-image Q (few-shot intent example type: 'product_image') ---
+USER: What category is this product photo: ../part2_image_classifier/data/sample_images/01_Trouser_PLACEHOLDER.png
+[intent classified: product_image]
+[tool_result: {"label": "Trouser", "confidence": 0.5, "fallback_mode": true, "fallback_reason": "ModuleNotFoundError: No module named 'torch'"}]
+AGENT: {"answer": "This product image is classified as 'Trouser' (fallback/dev mode).", "source": "image_classifier_tool", "confidence": 0.5}

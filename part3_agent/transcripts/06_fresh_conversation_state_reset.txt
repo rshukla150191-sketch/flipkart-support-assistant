@@ -1,0 +1,6 @@
+[NEW AgentSession() -- state before any turn: {}]
+--- Fresh conversation (no prior order mentioned) ---
+USER: What about the delivery time for that same order?
+[intent classified: policy]
+[order_features used -- falls back to defaults since nothing was remembered: None]
+AGENT: {"answer": "Orders can be cancelled for free any time before they are shipped.", "source": "policy_kb", "confidence": 0.3}

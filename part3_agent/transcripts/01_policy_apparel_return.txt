@@ -1,0 +1,5 @@
+--- Policy Q1 (few-shot intent example type: 'policy') ---
+USER: How long can I return apparel I ordered?
+[intent classified: policy]
+[retrieved top chunk: 'Apparel and footwear items can be returned within 14 days of delivery.' score=0.394]
+AGENT: {"answer": "Apparel and footwear items can be returned within 14 days of delivery.", "source": "policy_kb", "confidence": 0.39}

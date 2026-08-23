@@ -1,0 +1,72 @@
+[
+  {
+    "id": "doc_return_apparel",
+    "title": "Return window - Apparel & Footwear",
+    "text": "Apparel and footwear items can be returned within 14 days of delivery. The item must be unused, unwashed, and have all original tags attached. Refunds are processed once the returned item passes a quality check at the warehouse."
+  },
+  {
+    "id": "doc_return_electronics",
+    "title": "Return window - Electronics",
+    "text": "Electronics such as phones, laptops, and headphones can be returned within 7 days of delivery. The original box, invoice, and all in-box accessories must be included. Physically damaged or water-damaged electronics are not eligible for return."
+  },
+  {
+    "id": "doc_return_home",
+    "title": "Return window - Home & Furniture",
+    "text": "Home and furniture products can be returned within 10 days of delivery. Large furniture items require a reverse-pickup slot to be scheduled rather than a courier drop-off. Assembled furniture may incur a re-packaging fee if returned after assembly."
+  },
+  {
+    "id": "doc_return_beauty",
+    "title": "Return window - Beauty & Personal Care",
+    "text": "Beauty and personal care products are returnable within 7 days only if the safety seal is unbroken. Once opened or used, these items cannot be returned due to hygiene regulations. Damaged-on-arrival beauty products are an exception and can be reported for replacement."
+  },
+  {
+    "id": "doc_cod_refund",
+    "title": "COD refund timelines",
+    "text": "For Cash on Delivery orders, refunds are issued to the customer's bank account or Flipkart wallet rather than back to cash. COD refunds typically take 7-10 business days to reflect after the returned item is picked up and quality-checked. Customers can track refund status from the Orders page."
+  },
+  {
+    "id": "doc_prepaid_refund",
+    "title": "Prepaid refund timelines",
+    "text": "For prepaid orders paid by card, UPI, or wallet, refunds are credited back to the original payment method. Card and UPI refunds usually take 3-5 business days once the return is approved. Wallet refunds are typically instant after approval."
+  },
+  {
+    "id": "doc_delivery_sla_standard",
+    "title": "Delivery SLA - standard orders",
+    "text": "Standard orders are delivered within 3-7 business days depending on the delivery pincode. Metro cities generally see faster delivery within 2-4 days. Delivery estimates are shown at checkout and may shift during high-demand sale periods."
+  },
+  {
+    "id": "doc_delivery_sla_express",
+    "title": "Delivery SLA - express orders",
+    "text": "Express delivery orders are guaranteed within 1-2 business days in serviceable metro areas. Express delivery carries an additional shipping fee unless the order value crosses the free-express threshold. Express delivery is not available for oversized furniture or bulk orders."
+  },
+  {
+    "id": "doc_reverse_pickup_eligibility",
+    "title": "Reverse pickup eligibility",
+    "text": "Reverse pickup is available in pincodes served by Flipkart's own logistics network. If reverse pickup is unavailable at a customer's pincode, the customer is instead asked to self-ship the item and upload the courier receipt for reimbursement. Reverse pickup for large or fragile items must be scheduled at least 24 hours in advance."
+  },
+  {
+    "id": "doc_reverse_pickup_failed",
+    "title": "Failed reverse pickup attempts",
+    "text": "If a scheduled reverse pickup fails because the customer was unavailable, up to two re-attempts are made automatically. After two failed attempts, the customer must manually reschedule the pickup from the Orders page. Repeated failed pickups beyond 15 days from the return request may cause the return window to lapse."
+  },
+  {
+    "id": "doc_damaged_item",
+    "title": "Damaged or wrong item received",
+    "text": "If a customer receives a damaged, defective, or wrong item, they can report it within 48 hours of delivery for a free replacement or full refund regardless of the category's normal return window. Photo or video proof of the damage speeds up the resolution. This exception does not require the item's tags or packaging to be intact."
+  },
+  {
+    "id": "doc_cancellation",
+    "title": "Order cancellation policy",
+    "text": "Orders can be cancelled for free any time before they are shipped. Once an order has shipped, it can no longer be cancelled but can be returned after delivery under the applicable category return window. Cancelling a COD order does not involve any refund since no payment was collected upfront."
+  },
+  {
+    "id": "doc_exchange_policy",
+    "title": "Size or color exchange policy",
+    "text": "Apparel and footwear items eligible for return can also be exchanged for a different size or color within the same 14-day window, subject to availability. Exchanges follow the same unused-with-tags condition as returns. If the requested size is unavailable, the customer is offered a refund instead."
+  },
+  {
+    "id": "doc_warranty_electronics",
+    "title": "Manufacturer warranty on electronics",
+    "text": "Most electronics carry a separate manufacturer warranty that begins on the delivery date and is handled directly by the brand's service centers, not by Flipkart's own return process. Warranty claims after the 7-day Flipkart return window has closed must go through the manufacturer's authorized service center. Flipkart only facilitates the initial 7-day return, not ongoing warranty repairs."
+  }
+]

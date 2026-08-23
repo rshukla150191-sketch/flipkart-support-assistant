@@ -1,0 +1,5 @@
+--- Ungrounded policy question ---
+USER: Tell me a joke about cats.
+[intent classified: policy]
+[groundedness check: {'grounded': False, 'top_similarity': 0.0, 'threshold': 0.15}]
+AGENT: {"answer": "I don't have a confidently grounded policy answer for that (best match similarity 0.000 is below the 0.15 threshold). Please rephrase or contact a human agent.", "source": "policy_kb", "confidence": 0.0}
